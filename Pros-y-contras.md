@@ -2,17 +2,21 @@
 ## Kraken
 | Pros   | Contras|
 | ------ | -------------------- |
-|        |                      |
-|        |                      |
-|        |                      |
+| comunicacion entre varios dispositivos        | No tiene buena documentacion|
+| comunicacion y pruebas con dispositivos mobiles       | Tiene muchas dependencias para hacer una sola prueba web (Java, Ruby, Android, chromium variables de entorno, lo cual lo hace inviable o muy dificil de configurar para un ambiente de integracion continua)                     |
+|        |La gema estaba desactualizada con respecto a el codigo fuente, no tienen despliegue automatico                      |
+|        |La mantiene un grupo de investigacion con poca experiencia tecnica                      |
+|        |Tiene una arquitectura basada en eventos, todas las herramientas post selenium (puppeter, cypress y Playwright) que lo que justamente intentan es remover la latencia para reducir los flaky test en las ejecuciones de pruebas. |
 
 ## Playwright
 
 | Pros | Contras|
 | ---- | -------------------- |
-| Esta basado en promesas, es compatible con la todos los navegadores | No tiene tanta documentación y su comunidad no es tan extensa como otros herramientas |
+| Esta basado en promesas, es compatible con la todos los navegadores | la documentacion no es tan facil de asimilar como otras herramientas del mercado |
 | Es fácil de integrar con otros frameworks, y acepta selectores CSS para buscar elementos específicos en la página web | Sin embargo, los pasos que se realizan manual, en la automatización no se comportan igual, en aplicación como GHOST no es posible utilizar un ID como selector |
-|        |                 |
+|Mantenido por microsoft, commits frecuentes y buena documentacion        |                 |
+|Se puede adaptar a cualquier framework de pruebas (mocha, jasmine, jest, etc)       |                 |
+
 
 ## Cypress
 
