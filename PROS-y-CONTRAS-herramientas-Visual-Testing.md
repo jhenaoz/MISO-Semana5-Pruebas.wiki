@@ -8,3 +8,11 @@
 | Buena documentacion                                                    | Poco mantenimiento del la herramienta por la comunidad.                            |
 
 ## BackstopJs
+
+| PROS                                                                           | CONTRAS                                                                                                                   |
+|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| La integracion es mas rapida, ya que se pueden hacer las pruebas directamente. | Instala puppeter para steps adicionales requeridos en las pruebas                                                         |
+| Permite configurar diferentes viewports para visualizar la interfaz            | Requiere de un servidor para realizar la prueba, fue necesario la instalacion de un http server para servir las imagenes. |
+| Incluye un reporte HTML muy facil de entender.                                 | Dificil de instrumentar con el framework/libreria de pruebas diferente de puppeter.                                       |
+| Permite generar baselines automaticamente mediante el la herramienta de CLI    |                                                                                                                           |
+| Buen mantenimiento y documentacion por parte de la comunidad.                  |                                                                                                                           |
