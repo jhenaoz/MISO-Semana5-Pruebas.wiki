@@ -1,0 +1,1 @@
+![Retrospectiva DAKI](https://user-images.githubusercontent.com/2055110/120113789-bc3bc200-c141-11eb-87b2-464646a84a91.png)
